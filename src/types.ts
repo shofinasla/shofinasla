@@ -145,3 +145,12 @@ export interface InsightArticle {
   relatedProjectName?: string;
 }
 
+export interface YouTubeVideo {
+  id: string;
+  title: string;
+  url: string;
+  category: string;
+  publishedAt?: string;
+  description?: string;
+}
+

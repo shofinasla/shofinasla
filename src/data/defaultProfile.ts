@@ -1,4 +1,4 @@
-import { ProfileData, Project, SkillCategory, ExperienceItem, ClientCaseStudy, ServiceItem, FAQItem, TestimonialItem } from '../types';
+import { ProfileData, Project, SkillCategory, ExperienceItem, ClientCaseStudy, ServiceItem, FAQItem, TestimonialItem, YouTubeVideo } from '../types';
 
 export const initialProfile: ProfileData = {
   username: 'shofinasla',
@@ -13,7 +13,7 @@ export const initialProfile: ProfileData = {
   status: 'Siap Menerima Proyek Website Baru',
   avatarUrl: '/profil.png',
   instagramUrl: 'https://www.instagram.com/shofi_nasla',
-  youtubeUrl: '#',
+  youtubeUrl: 'https://www.youtube.com/@shofi_nasla',
   tiktokUrl: 'https://www.tiktok.com/@shofi_nasla',
   githubUrl: 'https://github.com/shofinasla',
   linkedinUrl: 'https://linkedin.com/in/shofinasla',
@@ -41,6 +41,37 @@ export const initialProfile: ProfileData = {
     'Pengembangan Landing Page Iklan (Google / Meta Ads)'
   ]
 };
+
+export const youtubeVideos: YouTubeVideo[] = [
+  {
+    id: 'u-pSqprCxZE',
+    title: 'Tutorial Buat Website | Part 1: Persiapan Aplikasi Wajib',
+    url: 'https://youtu.be/u-pSqprCxZE',
+    category: 'Tutorial Web',
+    publishedAt: '16 Okt 2026',
+    description: 'Persiapan aplikasi dan platform wajib (VS Code, GitHub, Cloudflare, dan Supabase) untuk membangun website bisnis yang profesional dan cepat.'
+  },
+  {
+    id: 'pqCuWIB5sO0',
+    title: 'Video viral hari ini | berita terhini | bahan bakar minyak [BBM]',
+    url: 'https://youtu.be/pqCuWIB5sO0',
+    category: 'Video'
+  },
+  {
+    id: 'yUO4RSNtFzA',
+    title: 'PUBG MOBILE | Mabar PUBG Mobile bersama teman lucknoot part 2',
+    url: 'https://youtu.be/yUO4RSNtFzA',
+    category: 'Gaming',
+    publishedAt: '26 Nov 2024'
+  },
+  {
+    id: 's0zC-1kCb_Q',
+    title: 'PUBG MOBILE | Mabar PUBG Mobile bersama teman lucknoot Part 1',
+    url: 'https://youtu.be/s0zC-1kCb_Q',
+    category: 'Gaming',
+    publishedAt: '26 Nov 2024'
+  }
+];
 
 export const realClientCaseStudies: ClientCaseStudy[] = [
   {

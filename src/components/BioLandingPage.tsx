@@ -11,6 +11,8 @@ import {
 } from 'lucide-react';
 import { ProfileData } from '../types';
 import { HeroPortrait } from './HeroPortrait';
+import { YouTubeVideoCard } from './YouTubeVideoCard';
+import { youtubeVideos } from '../data/defaultProfile';
 
 interface BioLandingPageProps {
   profile: ProfileData;
@@ -21,8 +23,8 @@ export const BioLandingPage: React.FC<BioLandingPageProps> = ({ profile, onNavig
   // Social & External URLs
   const instagramUrl = profile.instagramUrl || 'https://www.instagram.com/shofi_nasla';
   const tiktokUrl = profile.tiktokUrl || 'https://www.tiktok.com/@shofi_nasla';
-  const youtubeUrl = profile.youtubeUrl || '#';
-  const naslaDigitalUrl = 'https://instagram.com/nasladigital';
+  const youtubeUrl = profile.youtubeUrl && profile.youtubeUrl !== '#' ? profile.youtubeUrl : 'https://www.youtube.com/@shofi_nasla';
+  const naslaDigitalUrl = 'https://www.nasla.digital/';
 
   return (
     <div className="w-full min-h-screen bg-[#090d16] text-slate-100 flex flex-col items-center px-4 py-6 sm:py-10 selection:bg-sky-500 selection:text-slate-950 font-sans">
@@ -136,30 +138,8 @@ export const BioLandingPage: React.FC<BioLandingPageProps> = ({ profile, onNavig
             </div>
           </a>
 
-          {/* Card 5: YouTube */}
-          <a
-            href={youtubeUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="w-full group p-4 rounded-2xl bg-[#0e1424] hover:bg-[#131b30] border border-slate-800/80 hover:border-sky-500/50 transition-all duration-200 flex items-center justify-between gap-3 text-left active:scale-[0.99] shadow-sm"
-          >
-            <div className="flex items-center gap-3.5 min-w-0">
-              <div className="w-10 h-10 rounded-xl bg-red-500/10 border border-red-500/20 flex items-center justify-center shrink-0 text-red-400 group-hover:bg-red-500 group-hover:text-white transition-colors duration-200">
-                <Youtube className="w-5 h-5" />
-              </div>
-              <div className="min-w-0">
-                <span className="font-semibold text-sm sm:text-[15px] text-white group-hover:text-red-300 transition-colors block">
-                  YouTube
-                </span>
-                <p className="text-xs text-slate-400 truncate mt-0.5">
-                  Tutorial dan pembahasan seputar web, teknologi dan digital.
-                </p>
-              </div>
-            </div>
-            <div className="w-8 h-8 rounded-full flex items-center justify-center text-slate-400 group-hover:text-white group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all shrink-0">
-              <ArrowUpRight className="w-5 h-5" />
-            </div>
-          </a>
+          {/* Card 5: YouTube Video Showcase */}
+          <YouTubeVideoCard videos={youtubeVideos} channelUrl={youtubeUrl} />
 
         </section>
 

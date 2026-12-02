@@ -98,6 +98,7 @@ export function App() {
           profile={profile}
           onNavigateHome={() => navigateToPage('/')}
           onNavigateToSection={(sectionId) => navigateToPage('/', sectionId)}
+          onNavigatePage={navigateToPage}
         />
       );
     }

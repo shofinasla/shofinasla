@@ -30,12 +30,14 @@ interface AboutPageProps {
   profile: ProfileData;
   onNavigateHome: () => void;
   onNavigateToSection: (sectionId: string) => void;
+  onNavigatePage: (path: string, hash?: string) => void;
 }
 
 export const AboutPage: React.FC<AboutPageProps> = ({
   profile,
   onNavigateHome,
-  onNavigateToSection
+  onNavigateToSection,
+  onNavigatePage
 }) => {
   // Ensure page opens at top
   useEffect(() => {
@@ -675,8 +677,8 @@ export const AboutPage: React.FC<AboutPageProps> = ({
 
               <div className="pt-4 border-t border-sky-950">
                 <button
-                  onClick={() => onNavigateToSection('clients')}
-                  className="w-full py-2.5 px-4 rounded-xl bg-[#060913] hover:bg-sky-950/80 text-sky-300 hover:text-white border border-sky-900/40 text-xs font-semibold flex items-center justify-center gap-2 transition-colors"
+                  onClick={() => onNavigatePage('/projects')}
+                  className="w-full py-2.5 px-4 rounded-xl bg-[#060913] hover:bg-sky-950/80 text-sky-300 hover:text-white border border-sky-900/40 text-xs font-semibold flex items-center justify-center gap-2 transition-colors active:scale-95"
                 >
                   <span>Lihat Studi Kasus Klien</span>
                   <ArrowRight className="w-3.5 h-3.5" />
@@ -724,8 +726,8 @@ export const AboutPage: React.FC<AboutPageProps> = ({
 
               <div className="pt-4 border-t border-sky-950">
                 <button
-                  onClick={() => onNavigateToSection('clients')}
-                  className="w-full py-2.5 px-4 rounded-xl bg-[#060913] hover:bg-sky-950/80 text-sky-300 hover:text-white border border-sky-900/40 text-xs font-semibold flex items-center justify-center gap-2 transition-colors"
+                  onClick={() => onNavigatePage('/projects')}
+                  className="w-full py-2.5 px-4 rounded-xl bg-[#060913] hover:bg-sky-950/80 text-sky-300 hover:text-white border border-sky-900/40 text-xs font-semibold flex items-center justify-center gap-2 transition-colors active:scale-95"
                 >
                   <span>Lihat Studi Kasus Klien</span>
                   <ArrowRight className="w-3.5 h-3.5" />
@@ -777,8 +779,8 @@ export const AboutPage: React.FC<AboutPageProps> = ({
 
               <div className="pt-4 border-t border-sky-950">
                 <button
-                  onClick={() => onNavigateToSection('clients')}
-                  className="w-full py-2.5 px-4 rounded-xl bg-[#060913] hover:bg-sky-950/80 text-sky-300 hover:text-white border border-sky-900/40 text-xs font-semibold flex items-center justify-center gap-2 transition-colors"
+                  onClick={() => onNavigatePage('/projects')}
+                  className="w-full py-2.5 px-4 rounded-xl bg-[#060913] hover:bg-sky-950/80 text-sky-300 hover:text-white border border-sky-900/40 text-xs font-semibold flex items-center justify-center gap-2 transition-colors active:scale-95"
                 >
                   <span>Lihat Studi Kasus Klien</span>
                   <ArrowRight className="w-3.5 h-3.5" />
@@ -1178,8 +1180,8 @@ export const AboutPage: React.FC<AboutPageProps> = ({
 
             <button
               id="about-cta-view-projects"
-              onClick={() => onNavigateToSection('clients')}
-              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl bg-[#0d1424] hover:bg-[#131c33] text-slate-200 hover:text-white font-medium text-sm border border-sky-900/50 hover:border-sky-500/50 transition-all"
+              onClick={() => onNavigatePage('/projects')}
+              className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl bg-[#0d1424] hover:bg-[#131c33] text-slate-200 hover:text-white font-medium text-sm border border-sky-900/50 hover:border-sky-500/50 transition-all active:scale-95"
             >
               <span>Lihat Project</span>
               <ArrowUpRight className="w-4 h-4 text-sky-400" />

@@ -135,18 +135,6 @@ export const YouTubeVideoCard: React.FC<YouTubeVideoCardProps> = ({ videos, chan
         )}
       </div>
 
-      {/* Video Title & Description */}
-      <div className="space-y-1">
-        <h3 className="text-sm sm:text-[15px] font-semibold text-white leading-snug">
-          {activeVideo.title}
-        </h3>
-        {activeVideo.description && (
-          <p className="text-xs text-slate-400 leading-relaxed line-clamp-2">
-            {activeVideo.description}
-          </p>
-        )}
-      </div>
-
       {/* Multi-video Thumbnail Strip Selector */}
       {hasMultiple && (
         <div className="flex items-start gap-2.5 overflow-x-auto pb-1 pt-0.5">
@@ -178,9 +166,6 @@ export const YouTubeVideoCard: React.FC<YouTubeVideoCardProps> = ({ videos, chan
                     </div>
                   )}
                 </div>
-                <p className="text-[11px] font-medium truncate mt-1.5 px-0.5">
-                  {video.title}
-                </p>
               </button>
             );
           })}

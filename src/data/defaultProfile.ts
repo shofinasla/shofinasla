@@ -11,7 +11,7 @@ export const initialProfile: ProfileData = {
   whatsappUrl: 'https://wa.me/6288980863848?text=Halo%20Mas%20Ahmad%20Shofi%20Nasla,%20saya%20ingin%20konsultasi%20jasa%20pembuatan%20website%20untuk%20bisnis%20saya.',
   location: 'Indonesia (Melayani Klien Seluruh Indonesia & Remote Global)',
   status: 'Siap Menerima Proyek Website Baru',
-  avatarUrl: '/profil.png',
+  avatarUrl: '/profil-cutout.png',
   instagramUrl: 'https://www.instagram.com/shofi_nasla',
   youtubeUrl: 'https://www.youtube.com/@shofi_nasla',
   tiktokUrl: 'https://www.tiktok.com/@shofi_nasla',

@@ -27,10 +27,10 @@ export const BioLandingPage: React.FC<BioLandingPageProps> = ({ profile, onNavig
   const naslaDigitalUrl = 'https://www.nasla.digital/';
 
   return (
-    <div className="w-full min-h-screen bg-[#090d16] text-slate-100 flex flex-col items-center px-4 py-6 sm:py-10 selection:bg-sky-500 selection:text-slate-950 font-sans">
+    <div className="w-full min-h-screen bg-[#090d16] text-slate-100 flex flex-col items-center px-4 py-4 sm:py-8 selection:bg-sky-500 selection:text-slate-950 font-sans">
       
-      {/* Main Container: Mobile-first 320px-414px, max-w-[540px] on desktop */}
-      <div className="w-full max-w-[520px] flex flex-col items-center space-y-7 sm:space-y-8">
+      {/* Main Container: Mobile-first 320px-414px, max-w-[520px] on desktop */}
+      <div className="w-full max-w-[520px] flex flex-col items-center space-y-6 sm:space-y-7">
         
         {/* =========================================================================
             SECTION 1 — PROFILE & HERO PORTRAIT
